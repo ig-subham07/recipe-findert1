@@ -17,12 +17,6 @@ CSS: Styling the application to make it look great.
 
 JavaScript: Handling the application's logic, fetching data from a recipe API, and making the user interface interactive.
 
-🚀 How to Use
-To get a local copy up and running, follow these simple steps:
-
-Clone the repository:
-
-git clone https://github.com/your-username/recipe-finder.git
 
 Navigate to the project directory:
 
@@ -44,20 +38,3 @@ Search Results
 
 
 
-🙌 Contributing
-Contributions are what make the open-source community such an amazing place to learn, inspire, and create. Any contributions you make are greatly appreciated.
-
-If you have a suggestion that would make this better, please fork the repo and create a pull request. You can also simply open an issue with the tag "enhancement".
-
-Fork the Project
-
-Create your Feature Branch (git checkout -b feature/AmazingFeature)
-
-Commit your Changes (git commit -m 'Add some AmazingFeature')
-
-Push to the Branch (git push origin feature/AmazingFeature)
-
-Open a Pull Request
-
-📄 License
-This project is licensed under the MIT License. See the LICENSE file for more information.
