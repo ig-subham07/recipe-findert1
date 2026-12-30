@@ -20,7 +20,7 @@ JavaScript: Handling the application's logic, fetching data from a recipe API, a
 
 Navigate to the project directory:
 
-cd recipe-finder
+cd recipe-finder :- https://ig-subham07.github.io/recipe-findert1/
 
 Open index.html in your browser:
 You can do this by double-clicking the file or by right-clicking and selecting "Open with" your favorite browser.
@@ -28,7 +28,8 @@ You can do this by double-clicking the file or by right-clicking and selecting "
 That's it! You can now start searching for recipes.
 
 📸 Screenshots
-(Here you can add screenshots of your application. For example:)
+<img width="1919" height="997" alt="image" src="https://github.com/user-attachments/assets/fc9cf401-a4c0-40a8-9a9c-1e83788b54a9" />
+
 
 Homepage
 
